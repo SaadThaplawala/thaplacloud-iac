@@ -1,0 +1,14 @@
+{
+  "Name": "ThaplaCloud Auditor",
+  "Description": "Full read access including logs. Zero write permissions. For compliance.",
+  "Actions": [
+    "*/read",
+    "Microsoft.Insights/logs/*",
+    "Microsoft.OperationalInsights/workspaces/query/read"
+  ],
+  "NotActions": [],
+  "DataActions": [
+    "Microsoft.Storage/storageAccounts/blobServices/containers/blobs/read"
+  ],
+  "AssignableScopes": ["/subscriptions/42224d11-afa3-458e-a00d-2f10ed026e50"]
+}

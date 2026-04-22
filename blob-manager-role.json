@@ -1,0 +1,21 @@
+{
+  "Name": "ThaplaCloud Blob Manager",
+  "Description": "Can read/write blobs but cannot delete the Storage Account. Business safety guard.",
+  "Actions": [
+    "Microsoft.Storage/storageAccounts/read",
+    "Microsoft.Storage/storageAccounts/blobServices/containers/read",
+    "Microsoft.Storage/storageAccounts/blobServices/containers/write",
+    "Microsoft.Web/sites/*",
+    "Microsoft.Resources/subscriptions/resourceGroups/read"
+  ],
+  "NotActions": [
+    "Microsoft.Storage/storageAccounts/delete",
+    "Microsoft.Authorization/*/Write",
+    "Microsoft.Authorization/*/Delete"
+  ],
+  "DataActions": [
+    "Microsoft.Storage/storageAccounts/blobServices/containers/blobs/read",
+    "Microsoft.Storage/storageAccounts/blobServices/containers/blobs/write"
+  ],
+  "AssignableScopes": ["/subscriptions/42224d11-afa3-458e-a00d-2f10ed026e50"]
+}
